@@ -8,6 +8,9 @@ staging/
 parsed_chats/
 specs/
 
+# Runtime output
+logs/
+
 # Python
 __pycache__/
 *.pyc
